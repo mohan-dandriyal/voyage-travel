@@ -1,0 +1,1052 @@
+{
+  "common": {
+    "globalUI": {
+      "loadingText": "Loading WedBliss Experience...",
+      "notFoundText": "Page Not Found"
+    },
+    "Brand": {
+      "title": "WedBliss",
+      "description": "Crafting Timeless Celebrations"
+    },
+    "Footer": {
+      "logo": "/main logo/f-logo.png",
+      "logoAlt": "Voyage Travel More",
+      "backgroundImage": "/other/footer_bg.webp",
+      "description": "Discover breathtaking destinations, extraordinary experiences and unforgettable memories. Your next adventure begins with Voyage.",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "fl1",
+          "label": "Home",
+          "url": "#home"
+        },
+        {
+          "id": "fl2",
+          "label": "About Us",
+          "url": "#about"
+        },
+        {
+          "id": "fl3",
+          "label": "Our Services",
+          "url": "#services"
+        },
+        {
+          "id": "fl4",
+          "label": "Testimonials",
+          "url": "#testimonials"
+        },
+        {
+          "id": "fl5",
+          "label": "FAQ",
+          "url": "#faq"
+        },
+        {
+          "id": "fl6",
+          "label": "Contact Us",
+          "url": "#contact"
+        }
+      ],
+      "destinationsTitle": "Popular Destinations",
+      "destinations": [
+        {
+          "id": "fd1",
+          "label": "Paris, France",
+          "url": "#destinations"
+        },
+        {
+          "id": "fd2",
+          "label": "Santorini, Greece",
+          "url": "#destinations"
+        },
+        {
+          "id": "fd3",
+          "label": "Dubai, UAE",
+          "url": "#destinations"
+        },
+        {
+          "id": "fd4",
+          "label": "Bali, Indonesia",
+          "url": "#destinations"
+        },
+        {
+          "id": "fd5",
+          "label": "Switzerland",
+          "url": "#destinations"
+        },
+        {
+          "id": "fd6",
+          "label": "Maldives",
+          "url": "#destinations"
+        }
+      ],
+      "contactTitle": "Get In Touch",
+      "socialLinks": [
+        {
+          "id": "fs1",
+          "icon": "FaFacebookF",
+          "label": "Facebook",
+          "url": "https://www.facebook.com"
+        },
+        {
+          "id": "fs2",
+          "icon": "FaInstagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com"
+        },
+        {
+          "id": "fs3",
+          "icon": "FaYoutube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com"
+        },
+        {
+          "id": "fs4",
+          "icon": "FaLinkedinIn",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com"
+        }
+      ],
+      "legalLinks": [
+        {
+          "id": "fp1",
+          "label": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "id": "fp2",
+          "label": "Terms & Conditions",
+          "url": "/terms-and-conditions"
+        }
+      ],
+      "copyrightText": "© 2026 Voyage Travel More. All rights reserved. Powered By Lestow"
+    }
+  },
+  "categories": {
+    "WedBliss": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "WedBlissHeader2": {
+              "logo": "/main logo/logo.png",
+              "logoAlt": "Voyage Travel More",
+              "navLinks": [
+                {
+                  "id": "nl-home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "nl-destinations",
+                  "label": "Destinations",
+                  "url": "#destinations"
+                },
+                {
+                  "id": "nl-about",
+                  "label": "About",
+                  "url": "#about"
+                },
+                {
+                  "id": "nl-services",
+                  "label": "Services",
+                  "url": "#services"
+                },
+                {
+                  "id": "nl-testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "nl-faq",
+                  "label": "FAQ",
+                  "url": "#faq"
+                },
+                {
+                  "id": "nl-contact",
+                  "label": "Contact",
+                  "url": "#contact"
+                }
+              ],
+              "contactButton": {
+                "text": "+1 00000 00000",
+                "url": "tel:+10000000000"
+              }
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "WedBlissHero2": {
+              "subtitle": "EXPLORE THE WORLD",
+              "title1": "Travel More,",
+              "title2": "Live Better",
+              "description": "Discover breathtaking destinations, create unforgettable memories.",
+              "image1": "/other/hero_banner.webp",
+              "button": {
+                "text": "Plan Your Trip",
+                "url": "#contact"
+              },
+              "settings": {
+                "autoplay": true,
+                "interval": 6500,
+                "speed": 1400
+              },
+              "slides": [
+                {
+                  "id": 1,
+                  "image": "/other/hero_banner.webp",
+                  "alt": "Beautiful sunset overlooking Santorini, Greece",
+                  "position": "center"
+                },
+                {
+                  "id": 2,
+                  "image": "/other/hero_banner2.webp",
+                  "alt": "Scenic mountain landscape in Switzerland",
+                  "position": "center"
+                },
+                {
+                  "id": 3,
+                  "image": "/other/hero_banner3.webp",
+                  "alt": "Tropical beach destination in Bali",
+                  "position": "center"
+                }
+              ]
+            }
+          }
+        },
+        "Destinations": {
+          "variants": {
+            "WedBlissDestinations2": {
+              "title1": "Popular",
+              "title2": "Destinations",
+              "description": "Explore the most loved places around the world.",
+              "button": {
+                "text": "View All Destinations",
+                "url": "#contact"
+              },
+              "features": [
+                {
+                  "id": 1,
+                  "icon": "Plane",
+                  "title": "Best Prices",
+                  "description": "Guaranteed"
+                },
+                {
+                  "id": 2,
+                  "icon": "ShieldCheck",
+                  "title": "Safe & Secure",
+                  "description": "Booking"
+                },
+                {
+                  "id": 3,
+                  "icon": "Headset",
+                  "title": "24/7 Support",
+                  "description": "Always Here"
+                },
+                {
+                  "id": 4,
+                  "icon": "Star",
+                  "title": "Trusted by",
+                  "description": "Our Travelers"
+                }
+              ],
+              "destinations": [
+                {
+                  "id": 1,
+                  "title": "Paris",
+                  "country": "France",
+                  "image": "/destinations/paris.webp",
+                  "alt": "Eiffel Tower in Paris at sunset"
+                },
+                {
+                  "id": 2,
+                  "title": "Santorini",
+                  "country": "Greece",
+                  "image": "/destinations/santorini.webp",
+                  "alt": "Beautiful blue domes of Santorini"
+                },
+                {
+                  "id": 3,
+                  "title": "Dubai",
+                  "country": "UAE",
+                  "image": "/destinations/dubai.webp",
+                  "alt": "Dubai skyline and Burj Khalifa"
+                },
+                {
+                  "id": 4,
+                  "title": "Bali",
+                  "country": "Indonesia",
+                  "image": "/destinations/bali.webp",
+                  "alt": "Beautiful tropical landscape in Bali"
+                },
+                {
+                  "id": 5,
+                  "title": "Interlaken",
+                  "country": "Switzerland",
+                  "image": "/destinations/switzerland.webp",
+                  "alt": "Scenic Swiss Alps and lakes"
+                },
+                {
+                  "id": 6,
+                  "title": "Maldives",
+                  "country": "Maldives",
+                  "image": "/destinations/maldives.webp",
+                  "alt": "Luxury tropical island in Maldives"
+                }
+              ]
+            }
+          },
+          "AboutUs": {
+            "variants": {
+              "WedBlissAboutUs2": {
+                "subtitle": "OUR HERITAGE & PASSION",
+                "title1": "Elegance In Every",
+                "title2": "Celebration",
+                "description1": "At WedBliss, we believe your special day should be as effortless as it is extraordinary. Every floral arrangement, lighting hue, and culinary detail is thoughtfully composed.",
+                "description2": "With over a decade of luxury event management across premier venues worldwide, our dedicated concierge team handles every chapter of your journey so you can simply cherish every precious moment.",
+                "stats": [
+                  {
+                    "id": "s1",
+                    "number": "650",
+                    "suffix": "+",
+                    "text": "Couples Celebrated",
+                    "icon": "FaUsers"
+                  },
+                  {
+                    "id": "s2",
+                    "number": "12",
+                    "suffix": "Years",
+                    "text": "Luxury Experience",
+                    "icon": "FaRegCalendarAlt"
+                  },
+                  {
+                    "id": "s3",
+                    "number": "99",
+                    "suffix": "%",
+                    "text": "Client Satisfaction",
+                    "icon": "FaRegCheckCircle"
+                  }
+                ],
+                "imageMain": "/other/about_big.webp",
+                "imageSmall": "/other/about_small.webp"
+              }
+            }
+          },
+          "Services": {
+            "variants": {
+              "WedBlissServices2": {
+                "subtitle": "SIGNATURE OFFERINGS",
+                "title1": "Exquisite Event",
+                "title2": "Curation",
+                "description": "Each celebration is unique. Explore our specialized wedding and event services designed to create memories that linger for a lifetime.",
+                "services": [
+                  {
+                    "id": "s1",
+                    "title": "Grand Weddings",
+                    "description": "Comprehensive destination and royal wedding design, venue scouting, couture decor, and day-of orchestration.",
+                    "image": "/other/service_wedding.webp",
+                    "icon": "FaRing",
+                    "url": "#services"
+                  },
+                  {
+                    "id": "s2",
+                    "title": "Private Soirees",
+                    "description": "Intimate anniversaries, milestone birthdays, and engagement dinners curated with bespoke charm and fine culinary flair.",
+                    "image": "/other/service_private.webp",
+                    "icon": "FaGlassCheers",
+                    "url": "#services"
+                  },
+                  {
+                    "id": "s3",
+                    "title": "Corporate Galas",
+                    "description": "High-profile award nights, luxury product unveils, and executive summits executed with impeccable precision.",
+                    "image": "/other/service_corporate.webp",
+                    "icon": "FaUsers",
+                    "url": "#services"
+                  }
+                ]
+              }
+            }
+          },
+          "WhatWeDo": {
+            "variants": {
+              "WedBlissWhatWeDo2": {
+                "subtitle": "THE WEDBLISS STANDARD",
+                "title1": "Flawless Execution,",
+                "title2": "Artful",
+                "title3": "Detailing",
+                "description": "We partner with elite international suppliers, award-winning florists, and Michelin-inspired chefs to ensure every dimension of your event dazzles.",
+                "image": "/other/what_we_do.webp",
+                "features": [
+                  {
+                    "id": "p1",
+                    "icon": "FaBirthdayCake",
+                    "title": "Haute Cuisine & Decor",
+                    "description": "Sensory dining experiences paired with enchanting floral canopies and handcrafted table scapes."
+                  },
+                  {
+                    "id": "p2",
+                    "icon": "FaMapMarkedAlt",
+                    "title": "Charming Venues",
+                    "description": "Exclusive access to private villas, heritage castles, and sun-kissed coastlines."
+                  }
+                ]
+              }
+            }
+          },
+          "Gallery": {
+            "variants": {
+              "WedBlissGallery2": {
+                "subtitle": "PORTFOLIO OF WONDER",
+                "title1": "Unforgettable",
+                "title2": "Memories",
+                "description": "A glimpse into the magical celebrations, heartfelt laughter, and timeless romances we have had the honor to orchestrate.",
+                "images": [
+                  {
+                    "id": "gal1",
+                    "image": "/other/gallery_1.webp",
+                    "alt": "Luxury Wedding Mandap & Floral Arch"
+                  },
+                  {
+                    "id": "gal2",
+                    "image": "/other/gallery_2.webp",
+                    "alt": "Intimate Candlelit Dining Experience"
+                  },
+                  {
+                    "id": "gal3",
+                    "image": "/other/gallery_3.webp",
+                    "alt": "Bespoke Dessert & Champagne Table"
+                  },
+                  {
+                    "id": "gal4",
+                    "image": "/other/gallery_4.webp",
+                    "alt": "Grand Ballroom Ambient Production"
+                  },
+                  {
+                    "id": "gal5",
+                    "image": "/other/gallery_5.webp",
+                    "alt": "Whimsical Celebration Styling"
+                  },
+                  {
+                    "id": "gal6",
+                    "image": "/other/gallery_6.webp",
+                    "alt": "Romantic Fairy-lit Garden Soiree"
+                  }
+                ]
+              }
+            }
+          },
+          "Testimonials": {
+            "variants": {
+              "WedBlissTestimonials2": {
+                "subtitle": "HEARTFELT WORDS",
+                "title1": "What Our Couples",
+                "title2": "Say About Us",
+                "description": "The greatest reward of our journey is the radiant smile of our brides, grooms, and esteemed hosts.",
+                "testimonials": [
+                  {
+                    "id": "t1",
+                    "name": "Sophia & Alexander",
+                    "location": "Destination Wedding, Lake Como",
+                    "quote": "WedBliss transformed our dream into an absolute fairy tale. From the rehearsal dinner to the midnight fireworks, not a single detail went unnoticed. Truly world-class!",
+                    "rating": 5,
+                    "avatar": "/other/about_small.webp"
+                  },
+                  {
+                    "id": "t2",
+                    "name": "Marcus & Elena",
+                    "location": "Garden Gala, New York",
+                    "quote": "Their poise, creativity, and calm reassurance throughout the planning months took all the stress off our shoulders. Our guests are still raving about the evening!",
+                    "rating": 5,
+                    "avatar": "/other/about_big.webp"
+                  },
+                  {
+                    "id": "t3",
+                    "name": "Dev & Alisha",
+                    "location": "Palace Wedding, Udaipur",
+                    "quote": "The floral installations and lighting were simply breathtaking. If you want a luxury celebration that feels deeply personal, WedBliss is incomparable.",
+                    "rating": 5,
+                    "avatar": "/other/about_small.webp"
+                  },
+                  {
+                    "id": "t4",
+                    "name": "Julian & Camille",
+                    "location": "Chateau Wedding, Provence",
+                    "quote": "Every single detail was executed with absolute perfection. Our guests from across the world were enchanted by the seamless coordination and warmth.",
+                    "rating": 5,
+                    "avatar": "/other/about_big.webp"
+                  },
+                  {
+                    "id": "t5",
+                    "name": "Rohan & Meera",
+                    "location": "Beachfront Vows, Goa",
+                    "quote": "From sunset pheras to the energetic after-party, WedBliss brought vibrant energy, flawless timing, and magnificent design to life.",
+                    "rating": 5,
+                    "avatar": "/other/about_small.webp"
+                  },
+                  {
+                    "id": "t6",
+                    "name": "Oliver & Charlotte",
+                    "location": "Historic Estate, Cotswolds",
+                    "quote": "Working with WedBliss was effortless. They listened to our wildest ideas and turned them into an unforgettable weekend of celebration.",
+                    "rating": 5,
+                    "avatar": "/other/about_big.webp"
+                  }
+                ]
+              }
+            }
+          },
+          "Faq": {
+            "variants": {
+              "WedBlissFaq2": {
+                "subtitle": "CURIOUS MINDS",
+                "title1": "Frequently Asked",
+                "title2": "Questions",
+                "description": "Everything you need to know about starting your bespoke wedding or event journey with WedBliss.",
+                "image": "/other/faq.webp",
+                "faqs": [
+                  {
+                    "id": "faq1",
+                    "question": "What is the typical planning timeline for a luxury wedding?",
+                    "answer": "While we frequently plan grand celebrations 9 to 14 months in advance, our nimble concierge team can also design extraordinary weddings with shorter lead times depending on venue availability."
+                  },
+                  {
+                    "id": "faq2",
+                    "question": "Do you coordinate international destination celebrations?",
+                    "answer": "Yes, destination weddings are our signature specialty. We handle guest logistics, customs liaison, local vendor curation, and on-site event directors worldwide."
+                  },
+                  {
+                    "id": "faq3",
+                    "question": "How do you tailor the event to our personal taste and budget?",
+                    "answer": "We begin with an in-depth design consultation to create custom mood boards, bespoke menus, and transparent investment allocations tailored precisely to your priorities."
+                  },
+                  {
+                    "id": "faq4",
+                    "question": "Will our lead planner be on-site throughout the wedding day?",
+                    "answer": "Always. Your dedicated lead coordinator and an experienced on-site production team oversee every moment from dawn until the final guest departure."
+                  }
+                ]
+              }
+            }
+          },
+          "Contact": {
+            "variants": {
+              "WedBlissContact2": {
+                "subtitle": "REACH OUR CONCIERGE",
+                "title1": "Let's Begin Your",
+                "title2": "Celebration",
+                "description": "Tell us about your upcoming date, dream setting, and vision. We look forward to creating magic together.",
+                "contactInfo": {
+                  "phoneTitle": "Direct Line",
+                  "phone": "+1 000000000",
+                  "emailTitle": "Private Concierge",
+                  "email": "info@xyz.com",
+                  "addressTitle": "Headquarters",
+                  "address": "123 Main St,\nNew York, NY, USA"
+                },
+                "form": {
+                  "title": "Request A Consultation",
+                  "description": "Fill out your details below and a dedicated wedding designer will contact you within 24 hours.",
+                  "buttonText": "Schedule My Consultation"
+                },
+                "image": "/other/contact.webp",
+                "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              }
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "WedBlissAboutUs2": {
+              "subtitle": "ABOUT US",
+              "title1": "Explore More,",
+              "title2": "Experience Beyond",
+              "description": "At Voyage, we believe every journey should be extraordinary. From breathtaking landscapes to vibrant cultures, we create thoughtfully planned travel experiences that bring you closer to the world and leave you with unforgettable memories.",
+              "image": "/other/about.webp",
+              "imageAlt": "Travelers exploring beautiful mountain landscapes",
+              "features": [
+                {
+                  "id": 1,
+                  "icon": "MapPinned",
+                  "title": "Handpicked",
+                  "description": "Destinations"
+                },
+                {
+                  "id": 2,
+                  "icon": "UsersRound",
+                  "title": "Expert Travel",
+                  "description": "Guides"
+                },
+                {
+                  "id": 3,
+                  "icon": "Globe",
+                  "title": "Global",
+                  "description": "Experiences"
+                }
+              ],
+              "button": {
+                "text": "Learn More About Us",
+                "url": "#contact"
+              }
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "WedBlissServices2": {
+              "subtitle": "WHAT WE OFFER",
+              "title1": "Your Journey,",
+              "title2": "Our Expertise",
+              "description": "Everything you need for a seamless and unforgettable travel experience.",
+              "backgroundImage": "/other/services_bg.webp",
+              "backgroundAlt": "Beautiful mountain landscape overlooking a scenic lake",
+              "services": [
+                {
+                  "id": 1,
+                  "icon": "Plane",
+                  "title": "Flight Booking",
+                  "description": "Fly comfortably to your dream destinations with convenient flight options.",
+                  "image": "/services/flight.webp",
+                  "imageAlt": "Airplane flying above the clouds",
+                  "button": {
+                    "text": "Explore More",
+                    "url": "#contact"
+                  }
+                },
+                {
+                  "id": 2,
+                  "icon": "Hotel",
+                  "title": "Hotel & Resorts",
+                  "description": "Discover exceptional hotels and beautiful resorts for every journey.",
+                  "image": "/services/hotel.webp",
+                  "imageAlt": "Luxury resort overlooking the ocean",
+                  "button": {
+                    "text": "Explore More",
+                    "url": "#contact"
+                  }
+                },
+                {
+                  "id": 3,
+                  "icon": "Map",
+                  "title": "Tour Packages",
+                  "description": "Experience thoughtfully curated tours tailored to your travel dreams.",
+                  "image": "/services/tour.webp",
+                  "imageAlt": "Travelers exploring a beautiful destination",
+                  "button": {
+                    "text": "Explore More",
+                    "url": "#contact"
+                  }
+                },
+                {
+                  "id": 4,
+                  "icon": "Car",
+                  "title": "Car Rentals",
+                  "description": "Explore new destinations at your own pace with comfortable transportation.",
+                  "image": "/services/car.webp",
+                  "imageAlt": "Car traveling through a scenic mountain road",
+                  "button": {
+                    "text": "Explore More",
+                    "url": "#contact"
+                  }
+                },
+                {
+                  "id": 5,
+                  "icon": "FileCheck",
+                  "title": "Visa Assistance",
+                  "description": "Simplify your international travel with guidance for visa applications.",
+                  "image": "/services/visa.webp",
+                  "imageAlt": "Passport and international travel documents",
+                  "button": {
+                    "text": "Explore More",
+                    "url": "#contact"
+                  }
+                },
+                {
+                  "id": 6,
+                  "icon": "Heart",
+                  "title": "Honeymoon Trips",
+                  "description": "Celebrate your love with romantic escapes and unforgettable experiences.",
+                  "image": "/services/honeymoon.webp",
+                  "imageAlt": "Romantic tropical honeymoon destination",
+                  "button": {
+                    "text": "Explore More",
+                    "url": "#contact"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "WedBlissWhatWeDo2": {
+              "subtitle": "WHY CHOOSE VOYAGE",
+              "title1": "More Than Just",
+              "title2": "a Journey.",
+              "description": "Thoughtfully planned journeys, exceptional experiences and personalized service that make every adventure unforgettable.",
+              "images": [
+                {
+                  "id": 1,
+                  "image": "/gallery/italy.webp",
+                  "alt": "Positano's hillside houses overlooking the Amalfi Coast"
+                },
+                {
+                  "id": 2,
+                  "image": "/gallery/switzerland.webp",
+                  "alt": "The Matterhorn rising above alpine chalets"
+                }
+              ],
+              "highlight": {
+                "icon": "Globe",
+                "title": "Beyond Boundaries",
+                "description": "Travel with confidence."
+              },
+              "features": [
+                {
+                  "id": 1,
+                  "icon": "Globe",
+                  "title": "Handpicked Destinations",
+                  "description": "Explore extraordinary destinations carefully selected for unforgettable experiences."
+                },
+                {
+                  "id": 2,
+                  "icon": "Wallet",
+                  "title": "Best Value for Money",
+                  "description": "Enjoy exceptional travel experiences with transparent and competitive pricing."
+                },
+                {
+                  "id": 3,
+                  "icon": "ShieldCheck",
+                  "title": "Safe & Seamless Travel",
+                  "description": "Enjoy thoughtfully planned journeys with comfort, convenience and peace of mind."
+                },
+                {
+                  "id": 4,
+                  "icon": "Headset",
+                  "title": "Dedicated Travel Support",
+                  "description": "Get personalized guidance and assistance throughout your travel experience."
+                }
+              ],
+              "button": {
+                "text": "Start Your Journey",
+                "url": "#contact"
+              }
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "WedBlissTestimonials2": {
+              "subtitle": "TRAVELER STORIES",
+              "title1": "Journeys Worth",
+              "title2": "Talking About",
+              "description": "Discover what our travelers say about their unforgettable experiences with Voyage.",
+              "button": {
+                "text": "Plan Your Journey",
+                "url": "#contact"
+              },
+              "testimonials": [
+                {
+                  "id": 1,
+                  "name": "Sarah Mitchell",
+                  "designation": "Paris, France",
+                  "image": "/testimonials/user1.webp",
+                  "rating": 5,
+                  "description": "Voyage made our Paris vacation absolutely magical. From beautiful hotels to perfectly planned tours, every detail was thoughtfully arranged. We enjoyed every moment without worrying about a thing."
+                },
+                {
+                  "id": 2,
+                  "name": "James Anderson",
+                  "designation": "Dubai, UAE",
+                  "image": "/testimonials/user2.webp",
+                  "rating": 5,
+                  "description": "An incredible travel experience from beginning to end. The team understood exactly what we wanted and created a wonderful itinerary filled with exciting adventures and beautiful memories."
+                },
+                {
+                  "id": 3,
+                  "name": "Emily Johnson",
+                  "designation": "Santorini, Greece",
+                  "image": "/testimonials/user3.webp",
+                  "rating": 5,
+                  "description": "Our Santorini trip was everything we dreamed of. Stunning views, comfortable accommodation and exceptional service made this journey truly special. I would definitely travel with Voyage again."
+                },
+                {
+                  "id": 4,
+                  "name": "Michael Brown",
+                  "designation": "Bali, Indonesia",
+                  "image": "/testimonials/user4.webp",
+                  "rating": 5,
+                  "description": "The entire trip was seamless and beautifully organized. We discovered amazing places, experienced local culture and enjoyed excellent hospitality throughout our vacation."
+                },
+                {
+                  "id": 5,
+                  "name": "Sophia Wilson",
+                  "designation": "Interlaken, Switzerland",
+                  "image": "/testimonials/user5.webp",
+                  "rating": 5,
+                  "description": "Exploring Switzerland with Voyage was an unforgettable experience. Their attention to detail and personalized recommendations made our holiday relaxing, exciting and incredibly memorable."
+                },
+                {
+                  "id": 6,
+                  "name": "Daniel Thomas",
+                  "designation": "Maldives",
+                  "image": "/testimonials/user6.webp",
+                  "rating": 5,
+                  "description": "Our honeymoon was perfectly planned. Everything from airport transfers to our beautiful resort exceeded our expectations. Thank you for creating such a wonderful experience."
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "WedBlissGallery2": {
+              "subtitle": "EXPLORE THE WORLD",
+              "title1": "Memories Beyond",
+              "title2": "Borders.",
+              "description": "Every destination tells a story. Discover yours.",
+              "images": [
+                {
+                  "id": 1,
+                  "image": "/gallery/paris.webp",
+                  "title": "Paris",
+                  "location": "France"
+                },
+                {
+                  "id": 2,
+                  "image": "/gallery/bali.webp",
+                  "title": "Bali",
+                  "location": "Indonesia"
+                },
+                {
+                  "id": 3,
+                  "image": "/gallery/dubai.webp",
+                  "title": "Dubai",
+                  "location": "United Arab Emirates"
+                },
+                {
+                  "id": 4,
+                  "image": "/gallery/santorini.webp",
+                  "title": "Santorini",
+                  "location": "Greece"
+                },
+                {
+                  "id": 5,
+                  "image": "/gallery/maldives.webp",
+                  "title": "Maldives",
+                  "location": "Indian Ocean"
+                },
+                {
+                  "id": 6,
+                  "image": "/gallery/switzerland.webp",
+                  "title": "Swiss Alps",
+                  "location": "Switzerland"
+                },
+                {
+                  "id": 7,
+                  "image": "/gallery/italy.webp",
+                  "title": "Amalfi Coast",
+                  "location": "Italy"
+                },
+                {
+                  "id": 8,
+                  "image": "/gallery/thailand.webp",
+                  "title": "Phuket",
+                  "location": "Thailand"
+                },
+                {
+                  "id": 9,
+                  "image": "/gallery/japan.webp",
+                  "title": "Kyoto",
+                  "location": "Japan"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "WedBlissFaq2": {
+              "subtitle": "FREQUENTLY ASKED QUESTIONS",
+              "title1": "Your Questions,",
+              "title2": "Our Answers.",
+              "description": "Everything you need to know before starting your next adventure with Voyage.",
+              "image": "/other/faq.webp",
+              "imageAlt": "Traveler exploring the beautiful Mediterranean coastline",
+              "faqs": [
+                {
+                  "id": 1,
+                  "question": "How do I book a tour with Voyage?",
+                  "answer": "Choose your preferred destination and contact our travel experts. We will help you create your itinerary, select accommodation and complete your booking."
+                },
+                {
+                  "id": 2,
+                  "question": "Can I customize my travel package?",
+                  "answer": "Yes, our travel packages can be customized according to your preferences, budget, travel dates and desired experiences."
+                },
+                {
+                  "id": 3,
+                  "question": "Do you provide visa assistance?",
+                  "answer": "We provide guidance on visa applications, required documents and international travel requirements to help simplify your journey."
+                },
+                {
+                  "id": 4,
+                  "question": "Are flights included in tour packages?",
+                  "answer": "Flight inclusion depends on your selected travel package. Our team will provide a detailed breakdown of all inclusions before you confirm your booking."
+                },
+                {
+                  "id": 5,
+                  "question": "What is your cancellation policy?",
+                  "answer": "Cancellation and refund policies vary depending on the destination, accommodation and travel package. Please review your booking terms before confirming your reservation."
+                },
+                {
+                  "id": 6,
+                  "question": "Do you offer support during the trip?",
+                  "answer": "Our travel team is available to assist you with travel-related questions and unexpected situations throughout your journey."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "WedBlissContact2": {
+              "subtitle": "LET'S CONNECT",
+              "title1": "Your Next Journey",
+              "title2": "Awaits.",
+              "description": "Tell us where you dream of going. We'll take care of the rest.",
+              "image": "/other/contact-coast.webp",
+              "imageAlt": "Quiet Mediterranean bay and rocky headland at sunset",
+              "infoTitle": "Let's Plan Your Adventure",
+              "infoDescription": "Our travel experts are ready to help you explore the world.",
+              "contactDetails": [
+                {
+                  "id": 1,
+                  "icon": "Phone",
+                  "title": "Call Us",
+                  "value": "+1 00000 00000",
+                  "url": "tel:+10000000000"
+                },
+                {
+                  "id": 2,
+                  "icon": "Mail",
+                  "title": "Email Us",
+                  "value": "info@xyz.com",
+                  "url": "mailto:info@xyz.com"
+                },
+                {
+                  "id": 3,
+                  "icon": "MapPin",
+                  "title": "Visit Us",
+                  "value": "123 Main St, New York, NY, USA",
+                  "url": ""
+                }
+              ],
+              "form": {
+                "title": "Plan Your Trip",
+                "description": "Share your travel plans with us.",
+                "fields": [
+                  {
+                    "id": 1,
+                    "name": "fullName",
+                    "label": "Full Name",
+                    "type": "text",
+                    "placeholder": "Enter your name",
+                    "required": true
+                  },
+                  {
+                    "id": 2,
+                    "name": "email",
+                    "label": "Email Address",
+                    "type": "email",
+                    "placeholder": "Enter your email",
+                    "required": true
+                  },
+                  {
+                    "id": 3,
+                    "name": "contact",
+                    "label": "Contact Number",
+                    "type": "tel",
+                    "placeholder": "Enter your contact number",
+                    "required": true
+                  },
+                  {
+                    "id": 4,
+                    "name": "destination",
+                    "label": "Preferred Destination",
+                    "type": "select",
+                    "placeholder": "Select destination",
+                    "required": true,
+                    "options": [
+                      "Paris, France",
+                      "Santorini, Greece",
+                      "Dubai, UAE",
+                      "Bali, Indonesia",
+                      "Switzerland",
+                      "Maldives",
+                      "Other Destination"
+                    ]
+                  },
+                  {
+                    "id": 5,
+                    "name": "message",
+                    "label": "Your Message",
+                    "type": "textarea",
+                    "placeholder": "Tell us about your dream trip...",
+                    "required": true
+                  }
+                ],
+                "buttonText": "Send Enquiry",
+                "successMessage": "Thank you! Our travel team will contact you soon.",
+                "errorMessage": "Unable to submit your enquiry. Please try again."
+              }
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "shared": {
+          "Header": "WedBlissHeader2",
+          "Footer": "WedBlissFooter2"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "HeroSection",
+                "component": "WedBlissHero2"
+              },
+              {
+                "key": "AboutUs",
+                "component": "WedBlissAboutUs2"
+              },
+              {
+                "key": "Services",
+                "component": "WedBlissServices2"
+              },
+              {
+                "key": "WhatWeDo",
+                "component": "WedBlissWhatWeDo2"
+              },
+              {
+                "key": "Gallery",
+                "component": "WedBlissGallery2"
+              },
+              {
+                "key": "Testimonials",
+                "component": "WedBlissTestimonials2"
+              },
+              {
+                "key": "Faq",
+                "component": "WedBlissFaq2"
+              },
+              {
+                "key": "Contact",
+                "component": "WedBlissContact2"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

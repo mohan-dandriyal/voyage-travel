@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-heading: var(--font-playfair);
+  --font-body: var(--font-inter);
+
+  --color-primary: #111111;
+  --color-secondary: #956c48;
+  --color-dark: #171714;
+  --color-light: #faf8f5;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-playfair), serif;
+}
