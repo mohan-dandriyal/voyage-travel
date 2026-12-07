@@ -66,8 +66,8 @@ export default function Footer() {
     destinations,
     contactTitle,
     socialLinks,
-    legalLinks,
     copyrightText,
+    copyrightLink,
   } = FooterData;
 
   const { contactDetails } = ContactData;
@@ -376,7 +376,13 @@ export default function Footer() {
 
           {/* Copyright */}
           <p className="text-center font-body text-xs leading-relaxed text-white/60 sm:text-sm md:text-left">
-            {copyrightText}
+            {copyrightText}{" "}
+            <a
+              href={copyrightLink.href}
+              className="underline underline-offset-2 text-[#956c48] hover:text-white focus-visible:text-white"
+            >
+              {copyrightLink.label}
+            </a>
           </p>
 
        

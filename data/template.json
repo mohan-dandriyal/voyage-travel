@@ -106,19 +106,11 @@
           "url": "https://www.linkedin.com"
         }
       ],
-      "legalLinks": [
-        {
-          "id": "fp1",
-          "label": "Privacy Policy",
-          "url": "/privacy-policy"
-        },
-        {
-          "id": "fp2",
-          "label": "Terms & Conditions",
-          "url": "/terms-and-conditions"
-        }
-      ],
-      "copyrightText": "© 2026 Voyage Travel More. All rights reserved. Powered By Lestow"
+      "copyrightText": "© 2026 Voyage Travel More. All rights reserved. Powered By",
+      "copyrightLink": {
+        "label": "Lestow",
+        "href": "https://www.lestow.com/"
+      }
     }
   },
   "categories": {
