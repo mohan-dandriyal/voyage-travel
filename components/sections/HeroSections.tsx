@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, type CSSProperties } from "react";
 import Image from "next/image";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
@@ -168,18 +168,23 @@ export default function HeroSection() {
                   src={slide.image}
                   alt={slide.alt}
                   fill
-                  priority={index === 0}
+                  preload={index === 0}
                   sizes="100vw"
                   style={{
-                    objectPosition: slide.position,
-                  }}
-                  className="object-cover"
+                    "--hero-image-position": slide.position,
+                  } as CSSProperties}
+                  className="object-cover object-[25%_center] lg:object-(--hero-image-position)"
                 />
               </div>
             </SwiperSlide>
           ))}
         </Swiper>
       </div>
+
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-r from-[#ead9c9] via-[#ead9c9]/85 to-[#ead9c9]/30 lg:hidden"
+      />
 
       {/* Hero Content */}
       <div className="relative mx-auto w-full max-w-[1366px] px-6 pb-28 pt-40 md:px-10 lg:px-16">

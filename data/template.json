@@ -14,38 +14,6 @@
       "backgroundImage": "/other/footer_bg.webp",
       "description": "Discover breathtaking destinations, extraordinary experiences and unforgettable memories. Your next adventure begins with Voyage.",
       "quickLinksTitle": "Quick Links",
-      "quickLinks": [
-        {
-          "id": "fl1",
-          "label": "Home",
-          "url": "#home"
-        },
-        {
-          "id": "fl2",
-          "label": "About Us",
-          "url": "#about"
-        },
-        {
-          "id": "fl3",
-          "label": "Our Services",
-          "url": "#services"
-        },
-        {
-          "id": "fl4",
-          "label": "Testimonials",
-          "url": "#testimonials"
-        },
-        {
-          "id": "fl5",
-          "label": "FAQ",
-          "url": "#faq"
-        },
-        {
-          "id": "fl6",
-          "label": "Contact Us",
-          "url": "#contact"
-        }
-      ],
       "destinationsTitle": "Popular Destinations",
       "destinations": [
         {
@@ -128,14 +96,14 @@
                   "url": "#home"
                 },
                 {
-                  "id": "nl-destinations",
-                  "label": "Destinations",
-                  "url": "#destinations"
-                },
-                {
                   "id": "nl-about",
                   "label": "About",
                   "url": "#about"
+                },
+                {
+                  "id": "nl-destinations",
+                  "label": "Destinations",
+                  "url": "#destinations"
                 },
                 {
                   "id": "nl-services",
@@ -143,9 +111,19 @@
                   "url": "#services"
                 },
                 {
+                  "id": "nl-why-choose-us",
+                  "label": "Why Choose Us",
+                  "url": "#why-choose-us"
+                },
+                {
                   "id": "nl-testimonials",
                   "label": "Testimonials",
                   "url": "#testimonials"
+                },
+                {
+                  "id": "nl-gallery",
+                  "label": "Gallery",
+                  "url": "#gallery"
                 },
                 {
                   "id": "nl-faq",

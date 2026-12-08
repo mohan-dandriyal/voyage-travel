@@ -31,6 +31,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
   FooterData,
   ContactData,
+  HeaderData,
 } from "@/types/template.type";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
@@ -61,7 +62,6 @@ export default function Footer() {
     backgroundImage,
     description,
     quickLinksTitle,
-    quickLinks,
     destinationsTitle,
     destinations,
     contactTitle,
@@ -240,7 +240,7 @@ export default function Footer() {
           </div>
 
           {/* Column 2: Quick Links */}
-          <div className="footer-column">
+          <nav className="footer-column" aria-label={quickLinksTitle}>
 
             <h3 className="font-heading text-[23px] font-semibold">
               {quickLinksTitle}
@@ -250,7 +250,7 @@ export default function Footer() {
 
             <ul className="flex flex-col gap-4">
 
-              {quickLinks.map((link) => (
+              {HeaderData.navLinks.map((link) => (
                 <li key={link.id}>
 
                   <a
@@ -270,7 +270,7 @@ export default function Footer() {
               ))}
 
             </ul>
-          </div>
+          </nav>
 
           {/* Column 3: Destinations */}
           <div className="footer-column">

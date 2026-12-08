@@ -90,7 +90,7 @@ export default function DestinationsSection() {
       id="destinations"
       ref={sectionRef}
       aria-labelledby="destinations-title"
-      className="overflow-hidden bg-[#faf8f7] pt-5 pb-10 text-primary lg:pt-7 lg:pb-14"
+      className="overflow-hidden bg-[#faf8f7] py-10 text-primary lg:py-14"
     >
       <div className="mx-auto max-w-[1366px] px-5 md:px-10 lg:px-12">
 

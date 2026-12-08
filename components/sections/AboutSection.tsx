@@ -139,7 +139,7 @@ export default function AboutSection() {
       id="about"
       ref={sectionRef}
       aria-labelledby="about-title"
-      className="overflow-hidden bg-light pt-10 pb-5 lg:pt-14 lg:pb-7"
+      className="overflow-hidden bg-light py-10 lg:py-14"
     >
       <div className="mx-auto max-w-[1366px] px-5 md:px-10 lg:px-12">
 

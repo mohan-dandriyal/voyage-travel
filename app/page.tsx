@@ -20,10 +20,11 @@ export default function Home() {
 
       <main>
         <HeroSection />
-
+        
         <AboutSection />
 
         <DestinationsSection />
+
 
         <ServicesSection />
 

@@ -8,7 +8,6 @@ import {
   Wallet,
   ShieldCheck,
   Headset,
-  ArrowUpRight,
   type LucideIcon,
 } from "lucide-react";
 
@@ -42,7 +41,6 @@ export default function WhyChooseUsSection() {
     images,
     highlight,
     features,
-    button,
   } = WhyChooseUsData;
 
   const middle = Math.ceil(features.length / 2);
@@ -166,21 +164,6 @@ export default function WhyChooseUsSection() {
               },
             }
           );
-
-          // Float the secondary photo while the composition is visible.
-          gsap.to(".why-floating-image", {
-            y: -14,
-            duration: 2.4,
-            ease: "sine.inOut",
-            repeat: -1,
-            yoyo: true,
-            scrollTrigger: {
-              trigger: ".why-center",
-              start: "top bottom",
-              end: "bottom top",
-              toggleActions: "resume pause resume pause",
-            },
-          });
 
           // Bottom content
           gsap.fromTo(
@@ -360,21 +343,6 @@ export default function WhyChooseUsSection() {
                   </p>
 
                 </div>
-
-              </div>
-            )}
-
-            {/* Floating Secondary Image */}
-            {images[1] && (
-              <div className="why-floating-image absolute -right-4 top-[42%] hidden h-[145px] w-[120px] rotate-6 overflow-hidden rounded-xl border-[5px] border-light bg-primary shadow-2xl sm:block xl:-right-8 xl:h-[180px] xl:w-[145px]">
-
-                <Image
-                  src={images[1].image}
-                  alt={images[1].alt}
-                  fill
-                  sizes="145px"
-                  className="object-cover"
-                />
 
               </div>
             )}

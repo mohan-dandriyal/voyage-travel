@@ -367,7 +367,7 @@ export default function GallerySection() {
                 />
 
                 {/* Image overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 h-24 bg-linear-to-t from-black/80 to-transparent sm:inset-0 sm:h-auto sm:from-black/90 sm:via-black/10" />
 
                 {/* Destination information */}
                 <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
@@ -394,9 +394,9 @@ export default function GallerySection() {
         </div>
 
         {/* Side fade effects */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-[110] w-[8%] bg-gradient-to-r from-[#080808] to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-[110] hidden w-[8%] bg-linear-to-r from-[#080808] to-transparent sm:block" />
 
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-[110] w-[8%] bg-gradient-to-l from-[#080808] to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-[110] hidden w-[8%] bg-linear-to-l from-[#080808] to-transparent sm:block" />
 
       </div>
 

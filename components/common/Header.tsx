@@ -121,7 +121,7 @@ export default function Header() {
         }
       }}
       className={`fixed inset-x-0 top-0 z-[100] w-full transition-[background-color,box-shadow] duration-300 motion-reduce:transition-none ${
-        scrolled ? "bg-white shadow-sm" : menuOpen ? "bg-white lg:bg-transparent" : "bg-transparent"
+        scrolled ? "bg-white shadow-sm" : menuOpen ? "bg-white xl:bg-transparent" : "bg-transparent"
       }`}
     >
       <div
@@ -149,7 +149,7 @@ export default function Header() {
         {/* Desktop Navigation */}
         <nav
           aria-label="Main navigation"
-          className="hidden min-w-0 flex-1 items-center justify-center gap-4 lg:flex xl:gap-7"
+          className="hidden min-w-0 flex-1 items-center justify-center gap-4 xl:flex 2xl:gap-6"
         >
           {navLinks.map((link) => (
             <a
@@ -184,7 +184,7 @@ export default function Header() {
             ref={contactRef}
             href={contactButton.url}
             aria-label={`Call ${contactButton.text}`}
-            className="group inline-flex size-11 items-center justify-center gap-2 rounded-full bg-[#171714] text-sm font-medium text-white transition-colors duration-300 hover:bg-[#956c48] lg:w-auto lg:px-5"
+            className="group inline-flex size-11 items-center justify-center gap-2 rounded-full bg-[#171714] text-sm font-medium text-white transition-colors duration-300 hover:bg-[#956c48] xl:w-auto xl:px-5"
           >
             <Phone
               size={16}
@@ -192,7 +192,7 @@ export default function Header() {
               className="shrink-0 transition-transform duration-300 group-hover:rotate-12"
             />
 
-            <span className="hidden whitespace-nowrap lg:inline">
+            <span className="hidden whitespace-nowrap xl:inline">
               {contactButton.text}
             </span>
           </a>
@@ -204,7 +204,7 @@ export default function Header() {
             aria-controls="mobile-navigation"
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen((open) => !open)}
-            className="grid size-11 place-items-center rounded-full border border-primary/15 bg-white text-primary transition-colors hover:bg-light lg:hidden"
+            className="grid size-11 place-items-center rounded-full border border-primary/15 bg-white text-primary transition-colors hover:bg-light xl:hidden"
           >
             {menuOpen ? <X size={21} aria-hidden="true" /> : <Menu size={21} aria-hidden="true" />}
           </button>
@@ -216,7 +216,7 @@ export default function Header() {
         id="mobile-navigation"
         aria-label="Mobile navigation"
         inert={!menuOpen}
-        className={`absolute inset-x-0 top-full max-h-[calc(100dvh-96px)] overflow-y-auto border-t border-primary/10 bg-white px-5 py-3 shadow-md transition-[opacity,translate] duration-250 ease-out motion-reduce:translate-y-0 motion-reduce:transition-none md:px-8 lg:hidden ${
+        className={`absolute inset-x-0 top-full max-h-[calc(100dvh-96px)] overflow-y-auto border-t border-primary/10 bg-white px-5 py-3 shadow-md transition-[opacity,translate] duration-250 ease-out motion-reduce:translate-y-0 motion-reduce:transition-none md:px-8 xl:hidden ${
           menuOpen
             ? "translate-y-0 opacity-100"
             : "pointer-events-none -translate-y-2 opacity-0"
